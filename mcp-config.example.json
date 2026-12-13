@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "academic-research-papers": {
+      "url": "https://mcp.apify.com/?actors=rilafish/academic-research-papers-mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}

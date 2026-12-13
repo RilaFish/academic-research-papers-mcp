@@ -1,0 +1,52 @@
+{
+  "name": "academic-research-papers-mcp",
+  "mcpName": "io.github.RilaFish/academic-research-papers-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI & Stdio MCP Server for Academic Research Papers across OpenAlex, Europe PMC (PubMed/PMC), arXiv, and Crossref powered by Apify.",
+  "type": "module",
+  "license": "MIT",
+  "author": "RilaFish",
+  "bin": {
+    "academic-research-papers-mcp": "bin/cli.mjs",
+    "academic-papers-mcp": "bin/cli.mjs"
+  },
+  "files": [
+    "bin/",
+    "examples/",
+    "LICENSE",
+    "README.md",
+    "server.json",
+    "glama.json",
+    "mcp-config.example.json"
+  ],
+  "scripts": {
+    "start": "node bin/cli.mjs --mcp",
+    "test": "node --test tests/*.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/RilaFish/academic-research-papers-mcp.git"
+  },
+  "homepage": "https://apify.com/rilafish/academic-research-papers-mcp",
+  "bugs": {
+    "url": "https://github.com/RilaFish/academic-research-papers-mcp/issues"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "academic-research",
+    "openalex",
+    "pubmed",
+    "europe-pmc",
+    "arxiv",
+    "crossref",
+    "bibtex",
+    "citations",
+    "rag",
+    "apify"
+  ]
+}
