@@ -8,6 +8,8 @@ Zero-dependency Node.js CLI and stdio **Model Context Protocol (MCP)** server wr
 
 Search, deduplicate, and enrich peer-reviewed papers, biomedical studies, and preprints across **OpenAlex**, **Europe PMC (PubMed + PMC)**, **arXiv**, and **Crossref** — returning reconstructed full abstracts, Open Access PDFs, citation counts, author ORCIDs, institutional emails, APA citations, ready-to-paste BibTeX, and AI/RAG Markdown briefs.
 
+![Academic Research Papers MCP Preview](https://rilafish.github.io/assets/previews/academic-research-papers-mcp-preview.png)
+
 ## Quick Start
 
 ### 1. Hosted Apify MCP (Recommended — Zero Local Install)
