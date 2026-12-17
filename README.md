@@ -1,5 +1,7 @@
 # Academic Research, PubMed, arXiv & OpenAlex Papers MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-rilafish-academic-research-papers-mcp-ee593d6e/badge.svg)](https://www.tensorblock.co/mcp/servers/github-rilafish-academic-research-papers-mcp-ee593d6e)
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![Apify Actor](https://img.shields.io/badge/Apify-rilafish%2Facademic--research--papers--mcp-purple)](https://apify.com/rilafish/academic-research-papers-mcp)
 [![Glama MCP Server](https://glama.ai/mcp/servers/RilaFish/academic-research-papers-mcp/badges/score.svg)](https://glama.ai/mcp/servers/RilaFish/academic-research-papers-mcp)
