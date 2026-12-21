@@ -32,7 +32,7 @@ test('parseCliArgs parses search, direct IDs, filters, and output flags', () => 
         '--max-items',
         '8',
         '--only-new',
-        '--state-key',
+        '--state-store-name',
         'crispr-watch',
         '--markdown',
     ]);
@@ -47,7 +47,10 @@ test('parseCliArgs parses search, direct IDs, filters, and output flags', () => 
     assert.equal(opts.input.sortBy, 'citations');
     assert.equal(opts.input.maxItems, 8);
     assert.equal(opts.input.onlyNew, true);
-    assert.equal(opts.input.stateKey, 'crispr-watch');
+    assert.equal(opts.input.stateStoreName, 'crispr-watch');
+
+    const legacyOpts = parseCliArgs(['--state-key', 'legacy-watch']);
+    assert.equal(legacyOpts.input.stateStoreName, 'legacy-watch');
 
     const idOpts = parseCliArgs(['--ids', '10.1038/s41586-021-03819-2,arXiv:2201.00978', '--bibtex']);
     assert.equal(idOpts.bibtex, true);

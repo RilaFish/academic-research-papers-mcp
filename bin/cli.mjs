@@ -87,12 +87,12 @@ export const TOOL_DEFINITIONS = [
                 onlyNew: {
                     type: 'boolean',
                     default: false,
-                    description: 'Skip paperIds already delivered in earlier runs using stateKey.',
+                    description: 'Skip paperIds already delivered in earlier runs using stateStoreName.',
                 },
-                stateKey: {
+                stateStoreName: {
                     type: 'string',
                     default: 'academic-papers-seen-v1',
-                    description: 'Persistent Key-Value Store deduplication key when onlyNew=true.',
+                    description: 'Persistent Key-Value Store deduplication state identifier when onlyNew=true.',
                 },
             },
         },
@@ -143,7 +143,7 @@ OPTIONS:
   --no-dedup                  Disable cross-source deduplication
   --max-items <n>             Max papers to deliver (default: 10)
   --only-new                  Skip papers seen in earlier runs
-  --state-key <key>           Deduplication state key (default: academic-papers-seen-v1)
+  --state-store-name <name>   Deduplication state identifier (default: academic-papers-seen-v1)
   --markdown                  Print markdownBrief summaries instead of raw JSON
   --bibtex                    Print ready-to-paste BibTeX entries instead of raw JSON
   --help, -h                  Show this help
@@ -237,8 +237,9 @@ export function parseCliArgs(argv) {
             case '--only-new':
                 opts.input.onlyNew = true;
                 break;
+            case '--state-store-name':
             case '--state-key':
-                opts.input.stateKey = next();
+                opts.input.stateStoreName = next();
                 break;
             default:
                 break;
